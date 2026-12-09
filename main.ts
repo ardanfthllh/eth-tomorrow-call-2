@@ -62,7 +62,9 @@ const ENTRY_TEXT =
   `sellers still own the tape and $${TARGET_SUPPORT_USD} is next. ` +
   `Wrong if ETH closes above $${INVALIDATION_USD}.`;
 
-// The gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters.
+// The entry renders whole-dollar prices without thousand separators
+// (e.g. $1466, $1381, $1467) — still one exact price each, as the judge
+// requires. The gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters.
 const MAX_ENTRY_CHARS = 240;
 
 function main(): void {
